@@ -1,0 +1,162 @@
+<div class="footer-row-1">
+    <div class="container">
+        <div class="shopping-banners">
+            <div class="row">
+                {% for i in 1..4 %}
+                {% set shoppingBannerTitle = theme.settings["shopping_banner_title_" ~ loop.index] %}
+                {% set shoppingBannerImage = theme.settings["shopping_banner_image_" ~ loop.index] %}
+                {% set shoppingBannerLink = theme.settings["shopping_banner_link_" ~ loop.index] %}
+                {% if shoppingBannerTitle %}
+                <div class="col-md-3 col-lg-3 col-6 mb-5 mb-lg-0">
+                    {% if shoppingBannerLink %}
+                    <a href="{{ shoppingBannerLink }}" class="shopping-banner banner-{{i}}">
+                        {% else %}
+                        <div class="shopping-banner banner-{{i}}">
+                            {% endif %}
+                            <div class="shopping-banner-img">
+                                <img src="{{ themeAsset(shoppingBannerImage) }}" alt="">
+                            </div>
+                            <div class="shopping-banner-content">
+                                <div class="shopping-banner-title">{{ shoppingBannerTitle }}</div>
+                            </div>
+                            {% if shoppingBannerLink %}
+                    </a>
+                    {% else %}
+                </div>
+                {% endif %}
+            </div>
+            {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</div>
+</div>
+<div class="footer-row-2">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-12">
+                <div class="newsletter">
+                    <div class="newsletter-title">
+                        {% if theme.settings.newsletter_title %}
+                            <div>{{ theme.settings.newsletter_title }}</div>
+                        {% endif %}
+                        {% if theme.settings.newsletter_short_details %}
+                            <span>{{ theme.settings.newsletter_short_details }}</span>
+                        {% endif %}
+                    </div>
+                    <div class="newsletter-content">
+                        <form data-selector="newsletter-form">
+                            <input type="email" id="newsletter-email" name="email" placeholder="{{ theme.settings.newsletter_placeholder }}" onfocus="this.placeholder = ''" onblur="this.placeholder = '{{ theme.settings.newsletter_placeholder }}'" aria-label="Newsletter Email" autocomplete="off" >
+                            <button type="submit" aria-label="Submit">{{ theme.settings.newsletter_button }}</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="footer-social">
+                    <div class="footer-social-title">
+                        {% if theme.settings.footer_social_title %}
+                            <div>{{ theme.settings.footer_social_title }}</div>
+                        {% endif %}
+                   
+                    </div>
+                    <div class="social-sub-title">
+                        {% if theme.settings.footer_social_sub_title %}
+                            <span>{{ theme.settings.footer_social_sub_title }}</span>
+                        {% endif %}
+                    </div>
+                    <div class="social-inner">
+                        {% if theme.settings.facebook %}
+                        <a class="footer-social-facebook" href="{{ theme.settings.facebook }}" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        {% endif %}
+                        {% if theme.settings.twitter %}
+                        <a class="footer-social-twitter" href="{{ theme.settings.twitter }}" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        {% endif %}
+                        {% if theme.settings.instagram %}
+                        <a class="footer-social-instagram" href="{{ theme.settings.instagram }}" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="footer-row-3">
+    <div class="container">
+        {% if theme.settings.footer_links | spaceless | length > 0 %}
+        <div class="footer-menu-container row" data-menu-type="{{ theme.settings.footer_menu_type }}">
+            <div class="col-lg-3 col-md-6 col-sm-12 ">
+               {% if theme.settings.theme_banner_check_15 %}
+                   <div class="theme-banner mb-5">
+                       {% if theme.settings.theme_banner_link_15 %}
+                           <a href="{{ theme.settings.theme_banner_link_15 }}"{% if theme.settings.theme_banner_target_15 %} target="_blank"{% endif %}>
+                               <img src="{{ themeAsset(theme.settings.theme_banner_image_15) }}" alt="{{ theme.settings.theme_banner_tag_title_15 }}" />
+                           </a>
+                       {% else %}
+                           <img src="{{ themeAsset(theme.settings.theme_banner_image_15) }}" alt="{{ theme.settings.theme_banner_tag_title_15 }}" />
+                       {% endif %}
+                   </div>
+               {% endif %}
+                {% if theme.settings.phone %}
+                <div class="footer-phone">
+                    <a href="tel:{{ theme.settings.phone | replace({' ': ''}) }}">
+                        <i>
+                            <img src="{{ themeAsset('images/phone-footer.svg') }}" />
+                        </i>
+                        <span>{{ theme.settings.phone }}</span>
+                    </a>
+                </div>
+                {% endif %}
+                {% if theme.settings.mail %}
+                <div class="footer-mail">
+                    <a href="mailto:{{ theme.settings.mail }}">
+                        <i>
+                            <img src="{{ themeAsset('images/icon-mail.svg') }}" />
+                        </i>
+                        <span>{{ theme.settings.mail }}</span>
+                    </a>
+                </div>
+                {% endif %}
+            </div>
+            {{ theme.settings.footer_links | raw }}
+        </div>
+        {% endif %}
+        <div class="row">
+            <div class="col-12 footer-banks">
+                {% if theme.settings.theme_banner_check_16 %}
+                    <div class="theme-banner ">
+                        {% if theme.settings.theme_banner_link_16 %}
+                            <a href="{{ theme.settings.theme_banner_link_16 }}"{% if theme.settings.theme_banner_target_16 %} target="_blank"{% endif %}>
+                                <img src="{{ themeAsset(theme.settings.theme_banner_image_16) }}" alt="{{ theme.settings.theme_banner_tag_title_16 }}" />
+                            </a>
+                        {% else %}
+                            <img src="{{ themeAsset(theme.settings.theme_banner_image_16) }}" alt="{{ theme.settings.theme_banner_tag_title_16 }}" />
+                        {% endif %}
+                    </div>
+                {% endif %}
+            </div>
+            {% if theme.settings.copyright %}
+            <div class="col-12 copyright">{{ theme.settings.copyright | raw }}</div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% if theme.settings.whatsapp %}
+<div class="sticky-whatsapp">
+    <a href="https://wa.me/9{{ theme.settings.whatsapp | replace({' ': ''}) }}" target="_blank">
+        <i>
+            <img src="{{ themeAsset('images/icon-whatsapp.svg') }}" />
+        </i>
+        <div class="whatsapp-inner">
+            <span>{{ theme.settings.whatsapp_text }}</span>
+            <p>{{ theme.settings.whatsapp }}</p>
+        </div>
+    </a>
+</div>
+{% endif %}

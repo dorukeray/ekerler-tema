@@ -1,0 +1,1380 @@
+{
+    "theme_version": 2,
+    "group": {
+        "type": "tab",
+        "values": [
+            {
+                "name": "Genel Ayarlar",
+                "settings": {
+                    "logo": {
+                        "type": "image",
+                        "default_value": "images\/logo.png",
+                        "filename": "logo",
+                        "label": "Logo",
+                        "info": ""
+                    },
+                    "nopic_image": {
+                        "type": "image",
+                        "default_value": "images\/nopic_image.png",
+                        "filename": "nopic_image",
+                        "label": "Varsayılan Katalog Görseli",
+                        "info": "Resmi yüklenmemiş ürünler, kategoriler ve markalar için kullanabileceğiniz varsayılan görsel."
+                    },
+                    "header_cargo_text": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Header Cargo Text"
+                    },
+                    "optioned_product_view_type": {
+                        "type": "select",
+                        "default_value": "dropdown",
+                        "options": [
+                            {
+                                "label": "Aşağı açılır liste",
+                                "value": "dropdown"
+                            },
+                            {
+                                "label": "Seçenek listesi (tekil)",
+                                "value": "radiobox"
+                            },
+                            {
+                                "label": "Seçenek listesi (çoğul)",
+                                "value": "radiobox_multiple"
+                            }
+                        ],
+                        "label": "Varyantlı Ürün Gösterim Tipi",
+                        "info": ""
+                    },
+                    "optioned_product_price_view_type": {
+                        "type": "select",
+                        "default_value": "name",
+                        "options": [
+                            {
+                                "label": "Sadece seçenek adı",
+                                "value": "name"
+                            },
+                            {
+                                "label": "KDV dahil",
+                                "value": "name_with_tax_string"
+                            },
+                            {
+                                "label": "Fiyat + KDV",
+                                "value": "name_without_tax_string"
+                            }
+                        ],
+                        "label": "Varyantlı Ürün Fiyat Gösterim Tipi",
+                        "info": "Fiyat gösterim ayarı sadece Seçenek Listesi Çoğul opsiyonu ile beraber kullanılabilir."
+                    },
+                    "brand_view_type": {
+                        "type": "select",
+                        "default_value": "name",
+                        "options": [
+                            {
+                                "label": "İsim",
+                                "value": "name"
+                            },
+                            {
+                                "label": "Marka Logosu",
+                                "value": "logo"
+                            }
+                        ],
+                        "label": "Marka Gösterim Tipi",
+                        "info": "Seçilen kategorilere bağlı olan markalar, buradaki seçiminize göre gösterilecektir."
+                    },
+                    "showcase_repeat_columns": {
+                        "type": "select",
+                        "default_value": 3,
+                        "options": [
+                            {
+                                "label": "2",
+                                "value": 2
+                            },
+                            {
+                                "label": "3",
+                                "value": 3
+                            },
+                            {
+                                "label": "4",
+                                "value": 4
+                            },
+                            {
+                                "label": "5",
+                                "value": 5
+                            }
+                        ],
+                        "label": "Vitrinde 1 Satırdaki Ürün Adedi"
+                    },
+                    "display_category_detail": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Kategorilerin Detayda Gösterimi"
+                    },
+                    "display_brand_detail": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Markaların Detayda Gösterimi"
+                    },
+                    "display_bread_crumb": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Breadcrumb Kullanımı",
+                        "info": "Kategori ve Marka sayfalarında breadcrumb kullanımını aktif eder. Breadcrumb, web sitelerindeki kullanıcıların konumlarını takip etmelerini sağlayan bir navigasyon öğesidir ve gezdikleri sayfaların hiyerarşik yolunu gösterir."
+                    },
+                    "display_category_logo": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Kategori Logolarının Gösterimi",
+                        "info": "Açık olduğunda kategori listelenen yerlerde, kategori logosu gösterilir."
+                    },
+                    "display_category_subcategories": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Kategoriye Bağlı Alt Kategorilerin Gösterimi",
+                        "info": "Aktif edildiğinde kategoriye bağlı alt kategoriler, o kategorinin ürünleri listelenirken üst kısımda gösterilir."
+                    },
+                    "display_category_brands": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Kategorideki Markaların Gösterimi",
+                        "info": "Bir kategoride ürünleri yer alan markalar, o kategorinin ürünleri listelenirken üst kısımda gösterilir."
+                    },
+                    "display_sorting_options": {
+                        "type": "checkbox_group",
+                        "default_value": 1,
+                        "items": [
+                            {
+                                "label": "Fiyat Sıralama",
+                                "value": "display_price_sorting"
+                            },
+                            {
+                                "label": "Çok Değerlendirilenler",
+                                "value": "display_comment_count_sorting"
+                            },
+                            {
+                                "label": "Yüksek Puanlılar",
+                                "value": "display_rank_sorting"
+                            },
+                            {
+                                "label": "Yeni Eklenenler",
+                                "value": "display_product_new_sorting"
+                            },
+                            {
+                                "label": "İndirim Oranı",
+                                "value": "display_product_discount_sorting"
+                            },
+                            {
+                                "label": "Alfabetik Sıralama",
+                                "value": "display_alphabetic_sorting"
+                            }
+                        ],
+                        "label": "Sıralama Seçeneklerinin Kullanımı",
+                        "info": "Kategori ve marka ürünleri ile arama sonuçları sayfalarında ürünlerinizin belirttiğiniz şartlara göre sıralanması opsiyonunu açar. "
+                    },
+                    "display_order_tax_information": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Sipariş aşamalarında KDV Gösterimi",
+                        "info": ""
+                    },
+                    "display_category_or_brand_filter": {
+                        "type": "checkbox",
+                        "default_value": 0,
+                        "label": "Sayfalar için Kategori ve Marka Bazlı Filtreleme",
+                        "info": "Örneğin, indirimli ürünler sayfasında kategori ve marka filtrelemesi yapmanıza imkan verir."
+                    },
+                    "display_sku": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Stok Kodlarının Gösterimi",
+                        "info": "Sistemde, vitrinlerde ve ürün detay sayfalarında stok kodlarının gösterilmesini\/gizlenmesini sağlar."
+                    },
+                    "display_without_tax_price": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "KDV Hariç Fiyat Gösterimi",
+                        "info": ""
+                    },
+                    "display_retailer_comparison_price": {
+                        "type": "checkbox",
+                        "default_value": 0,
+                        "label": "Bayilere Ürünlerin Ana Fiyatının da Gösterilmesi",
+                        "info": ""
+                    },
+                    "display_product_lowest_price": {
+                        "type": "checkbox",
+                        "default_value": 0,
+                        "label": "En Düşük Taksit Miktarı Gösterimi",
+                        "info": "Ürün detaylı sayfasında sistemde aktif pos bilgisine göre kredi kartı oranları ve taksit sayısına göre en düşük taksit miktarının gösterilmesini sağlar.Eğer 0 TL ise göstermez. Örn: \"23 TL'den başlayan takistlerle!!\""
+                    },
+                    "display_compare_button": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Ürün Karşılaştırma Butonunun Kullanımı",
+                        "info": "Sitenizdeki ürünleri birbiri arasında kıyaslamanızı , karşılaştırmanızı sağlar."
+                    },
+                    "display_product_attributes": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Ürün Detayda Ürün Özelliklerinin Gösterimi",
+                        "info": ""
+                    },
+                    "use_facebook_login": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Facebook Login Sistemi",
+                        "info": "Facebook üyeliği üzerinden sisteme üye olma özelliğidir."
+                    },
+                    "use_google_login": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Google Hesabı ile Login Sistemi",
+                        "info": "Google hesabı üzerinden sisteme üye olma özelliğidir."
+                    },
+                    "use_lazy_load": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Jquery Lazy Load Eklentisi Kullanımı",
+                        "info": "Siteniz üzerinde bulunan resim dosyalarını ziyaretçilerinize ilk yükleme anında göstermek yerine gezinti sırasında yüklenmesini sağlayarak sitenizin ilk açılış performansını artıran bir özelliktir."
+                    },
+                    "use_search_auto_complete": {
+                        "type": "checkbox",
+                        "default_value": 0,
+                        "label": "Otomatik Tamamlama Sistemi",
+                        "info": "Aktif edildiğinde, sağ ve üst blok arama kısımlarında Otomatik Tamamlama Özelliği açılır."
+                    },
+                    "use_social_links": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Paylaşım Linkleri Kullanımı",
+                        "info": ""
+                    },
+                    "use_rich_snippets": {
+                        "type": "checkbox",
+                        "default_value": 1,
+                        "label": "Rich Snippets Kullanımı",
+                        "info": "Google aramalarında ürününüze ait özel bilgilerin görünmesini sağlar."
+                    },
+                    "product_detail_page_tabs": {
+                        "type": "checkbox_group",
+                        "default_value": 1,
+                        "items": [
+                            {
+                                "label": "Ürün Yorumları",
+                                "value": "display_product_comments"
+                            },
+                            {
+                                "label": "Taksit Seçenekleri",
+                                "value": "display_payment_options"
+                            },
+                            {
+                                "label": "Önerileriniz",
+                                "value": "display_product_feeds"
+                            },
+                            {
+                                "label": "Özel Bilgi Alanları",
+                                "value": "display_special_information_area"
+                            }
+                        ],
+                        "label": "Ürün İnceleme Sayfası Sekmeleri",
+                        "info": "Ürün inceleme sayfasında görüntülenen sekmeleri açıp kapatabilirsiniz"
+                    }
+                }
+            },
+            {
+                "name": "Tema Dil Değişkenleri",
+                "settings": {
+                    "navigation_showall": {
+                        "type": "text",
+                        "default_value": "Tümünü Göster",
+                        "label": "Navigasyon Tümünü Göster"
+                    },
+                    "mobile_categories_goback": {
+                        "type": "text",
+                        "default_value": "Geri Dön",
+                        "label": "Mobile Navigasyon Geri Dön"
+                    },
+                    "user_login_page_title": {
+                        "type": "text",
+                        "default_value": "Giriş Yap",
+                        "label": "Login Sayfası Giriş Yap Metni"
+                    },
+                    "user_login_page_buton_title": {
+                        "type": "text",
+                        "default_value": "Giriş Yap",
+                        "label": "Login Sayfası Birincil Buton Metni"
+                    },
+                    "user_signup_page_title": {
+                        "type": "text",
+                        "default_value": "Henüz Üye Değil Misiniz?",
+                        "label": "Login Sayfası Üye Ol Metni"
+                    },
+                    "user_signup_page_button_title": {
+                        "type": "text",
+                        "default_value": "Hemen Üye Ol",
+                        "label": "Login Sayfası Hemen Üye Ol Metni"
+                    },
+                    "user_signup_page_facebook_title": {
+                        "type": "text",
+                        "default_value": "Facebook ile Bağlan",
+                        "label": "Login Sayfası Facebook İle Bağlan Metni"
+                    },
+                    "user_signup_page_google_title": {
+                        "type": "text",
+                        "default_value": "Google ile Bağlan",
+                        "label": "Login Sayfası Google İle Bağlan Metni"
+                    },
+                    "user_signup_page_not_login_title": {
+                        "type": "text",
+                        "default_value": "Üye Olmadan Devam Et",
+                        "label": "Login Sayfası Üye Olmadan Devam Et Metni"
+                    },
+                   
+                    "label_new": {
+                        "type": "text",
+                        "default_value": "Yeni",
+                        "label": "Yeni Etiketi"
+                    },
+                    "label_gift": {
+                        "type": "text",
+                        "default_value": "Hediyeli",
+                        "label": "Hediyeli Etiketi"
+                    },
+                    "label_soldout": {
+                        "type": "text",
+                        "default_value": "Tükendi",
+                        "label": "Tükendi Etiketi"
+                    },
+                    "addtocart_button": {
+                        "type": "text",
+                        "default_value": "Sepete Ekle",
+                        "label": "Sepete Ekle Butonu"
+                    },
+                    "quickorder_button": {
+                        "type": "text",
+                        "default_value": "Hemen Al",
+                        "label": "Hemen Al Butonu"
+                    },
+                    "nostock_button": {
+                        "type": "text",
+                        "default_value": "Stokta Yok",
+                        "label": "Stokta Yok Butonu"
+                    },
+                    "remindme_button": {
+                        "type": "text",
+                        "default_value": "Gelince Haber Ver",
+                        "label": "Gelince Haber Ver Butonu"
+                    },
+                    "detail_category_text": {
+                        "type": "text",
+                        "default_value": "kategori etiketine sahip diğer ürünler",
+                        "label": "Ürün Detay Kategori Metni"
+                    },
+                    "detail_brand_text": {
+                        "type": "text",
+                        "default_value": "marka etiketine sahip diğer ürünler",
+                        "label": "Ürün Detay Marka Metni"
+                    },
+                    "detail_label_text": {
+                        "type": "text",
+                        "default_value": "etiketine sahip diğer ürünler",
+                        "label": "Ürün Detay Etiket Metni"
+                    },
+                    "fancybox_share": {
+                        "type": "text",
+                        "default_value": "Ürünü Paylaş",
+                        "label": "Ürün Detay Açılır Görsel Paylaş Butonu"
+                    },
+                    "promotion_title": {
+                        "type": "text",
+                        "default_value": "Promosyonlar",
+                        "label": "Promosyonlar"
+                    },
+                    "chosen_promotion": {
+                        "type": "text",
+                        "default_value": "Promosyon Seçildi",
+                        "label": "Promosyon Seçildi"
+                    },
+                    "choose_promotion": {
+                        "type": "text",
+                        "default_value": "Promosyon Seç",
+                        "label": "Promosyon Seç"
+                    },
+                    "tab_product_info": {
+                        "type": "text",
+                        "default_value": "Ürün Bilgisi",
+                        "label": "Ürün Bilgisi"
+                    },
+                    "tab_product_comments": {
+                        "type": "text",
+                        "default_value": "Yorumlar",
+                        "label": "Yorumlar"
+                    },
+                    "tab_product_payment_options": {
+                        "type": "text",
+                        "default_value": "Taksit Seçenekleri",
+                        "label": "Taksit Seçenekleri"
+                    },
+                    "tab_product_feeds": {
+                        "type": "text",
+                        "default_value": "Önerileriniz",
+                        "label": "Önerileriniz"
+                    },
+                    "added_to_cart": {
+                        "type": "text",
+                        "default_value": "SEPETİNİZE EKLENMİŞTİR",
+                        "label": "Sepetinize Eklenmiştir"
+                    },
+                    "user_add_my_favorites": {
+                        "type": "text",
+                        "default_value": "Favorilerime Ekle",
+                        "label": "Favorilerime Ekle"
+                    },
+                    "user_favorite_product": {
+                        "type": "text",
+                        "default_value": "Favori Ürün",
+                        "label": "Favori Ürün"
+                    },
+                    "user_recommend_product": {
+                        "type": "text",
+                        "default_value": "Tavsiye Et",
+                        "label": "Tavsiye Et"
+                    },
+                    "showcase_comment_point_text": {
+                        "type": "text",
+                        "default_value": "Puan",
+                        "label": "Vitrin Yorumları Puan Metni"
+                    },
+                    "showcase_comment_text": {
+                        "type": "text",
+                        "default_value": "Yorum",
+                        "label": "Vitrin Yorumları Yorum Metni"
+                    },
+                    "user_add_comment": {
+                        "type": "text",
+                        "default_value": "Yorum Yaz",
+                        "label": "Yorum Yaz"
+                    },
+                    "user_price_warning": {
+                        "type": "text",
+                        "default_value": "Fiyatı Düşünce Haber Ver",
+                        "label": "Fiyatı Düşünce Haber Ver"
+                    },
+                    "user_share": {
+                        "type": "text",
+                        "default_value": "Paylaş",
+                        "label": "Paylaş"
+                    },
+                    "language_options": {
+                        "type": "text",
+                        "default_value": "Dil Seçenekleri",
+                        "label": "Dil Seçenekleri"
+                    },
+                    "currency_options": {
+                        "type": "text",
+                        "default_value": "Para Birimi",
+                        "label": "Para Birimi"
+                    },
+                    "combined_products": {
+                        "type": "text",
+                        "default_value": "Bulunduğu Kombinler",
+                        "label": "Kombin Ürünler"
+                    },
+                    "combine_addtocart": {
+                        "type": "text",
+                        "default_value": "SEPETE EKLE",
+                        "label": "Sepete Ekle (Kombin)"
+                    },
+                    "combine_incart": {
+                        "type": "text",
+                        "default_value": "ÜRÜN SEPETİNİZDE",
+                        "label": "Ürün Sepetinizde (Kombin)"
+                    },
+                    "combine_remind_me": {
+                        "type": "text",
+                        "default_value": "GELİNCE HABER VER",
+                        "label": "Gelince Haber Ver (Kombin)"
+                    },
+                    "combine_addalltocart": {
+                        "type": "text",
+                        "default_value": "TÜMÜNÜ SEPETE EKLE",
+                        "label": "Tümünü Sepete Ekle (Kombin)"
+                    },
+                    "similar_products": {
+                        "type": "text",
+                        "default_value": "Benzer Ürünler",
+                        "label": "Benzer Ürünler Başlığı"
+                    },
+                    "offered_products": {
+                        "type": "text",
+                        "default_value": "Tavsiye Ürünler",
+                        "label": "Tavsiye Ürünler Başlığı"
+                    },
+                    "horizontal_filter_menu_title": {
+                        "type": "text",
+                        "default_value": "Filtrele",
+                        "label": "Yatay Filtre Başlığı"
+                    },
+                    "horizontal_filter_menu_clear": {
+                        "type": "text",
+                        "default_value": "Tümünü Kaldır",
+                        "label": "Yatay Filtre Tümünü Kaldır"
+                    },
+                    "horizontal_filter_menu_choose": {
+                        "type": "text",
+                        "default_value": "Seçiminiz",
+                        "label": "Yatay Filtre Seçiminiz"
+                    },
+                    "product_category_list_header": {
+                        "type": "text",
+                        "default_value": "İlgili Alt Kategoriler",
+                        "label": "Alt Kategoriler Metni"
+                    },
+                    "product_brand_list_header": {
+                        "type": "text",
+                        "default_value": "Markalar",
+                        "label": "Markalar Metni"
+                    },
+                    "user_login": {
+                        "type": "text",
+                        "default_value": "Üye Girişi",
+                        "label": "Üye Girişi"
+                    },
+                    "user_signup": {
+                        "type": "text",
+                        "default_value": "Üye Ol",
+                        "label": "Üye Ol"
+                    },
+                    "user_myaccount": {
+                        "type": "text",
+                        "default_value": "Hesabım",
+                        "label": "Hesabım"
+                    },
+                    "user_logout": {
+                        "type": "text",
+                        "default_value": "Çıkış",
+                        "label": "Çıkış"
+                    },
+                    "product_price_earnings": {
+                        "type": "text",
+                        "default_value": "Kazancınız",
+                        "label": "Kazancınız Yasısı"
+                    },
+                    "search_placeholder": {
+                        "type": "text",
+                        "default_value": "Ürünün adını ya da stok kodunu yazınız",
+                        "label": "Arama Metni"
+                    },
+                    "search_button": {
+                        "type": "text",
+                        "default_value": "ARA",
+                        "label": "Arama Butonu Metni"
+                    },
+                    "cart_title": {
+                        "type": "text",
+                        "default_value": "Sepet",
+                        "label": "Sepet Butonu"
+                    },
+                    "cart_popup_title": {
+                        "type": "text",
+                        "default_value": "Alışveriş Sepeti",
+                        "label": "Açılır Sepet Başlığı"
+                    },
+                    "cart_popup_subtitle_1": {
+                        "type": "text",
+                        "default_value": "Sepetinizde",
+                        "label": "Sepetinizde +"
+                    },
+                    "cart_popup_subtitle_2": {
+                        "type": "text",
+                        "default_value": "ürün",
+                        "label": "+ ürün"
+                    },
+                    "cart_popup_subtitle_3": {
+                        "type": "text",
+                        "default_value": "bulunmaktadır",
+                        "label": "+ bulunmaktadır"
+                    },
+                    "cart_popup_total_title": {
+                        "type": "text",
+                        "default_value": "Sepet Toplamı",
+                        "label": "Sepet Toplamı"
+                    },
+                    "cart_popup_buy_button": {
+                        "type": "text",
+                        "default_value": "Ödeme Yap",
+                        "label": "Sepete Git Butonu"
+                    },
+                    "cart_popup_continue_button": {
+                        "type": "text",
+                        "default_value": "Alışverişe Devam Et",
+                        "label": "Alışverişe Devam Et Butonu"
+                    },
+                    "cart_popup_empty_title": {
+                        "type": "text",
+                        "default_value": "Sepetinizde ürün bulunmamaktadır.",
+                        "label": "Sepetinizde ürün bulunmamaktadır"
+                    },
+                    "cart_popup_start_shopping_button": {
+                        "type": "text",
+                        "default_value": "Alışverişe Başla",
+                        "label": "Alışverişe Başla Butonu"
+                    },
+                    "cart_delete_title": {
+                        "type": "text",
+                        "default_value": "Ürün Sepetten Silinecektir!",
+                        "label": "Sepet Ürün Silme Onay Başlığı"
+                    },
+                    "cart_delete_negative": {
+                        "type": "text",
+                        "default_value": "İptal",
+                        "label": "Sepet Ürün Silme İptal Butonu"
+                    },
+                    "cart_delete_positive": {
+                        "type": "text",
+                        "default_value": "Ürünü Sil",
+                        "label": "Sepet Ürün Silme Onay Butonu"
+                    }
+                }
+            },
+            {
+                "name": "Footer",
+                "settings": {
+                    "copyright": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Copyright Yazısı"
+                    },
+                    "footer_links": {
+                        "type": "codeeditor",
+                        "default_value": "",
+                        "label": "Footer Menüleri"
+                    },
+                    "shopping_banner_title_1": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Alışveriş Banner Başlığı #1"
+                    },
+                    "shopping_banner_link_1": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Alışveriş Banner Linki #1"
+                    },
+                    "shopping_banner_image_1": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "shopping_banner_image_1",
+                        "label": "Alışveriş Banner Resmi #1"
+                    },
+                    "shopping_banner_title_2": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Alışveriş Banner Başlığı #2"
+                    },
+                    "shopping_banner_link_2": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Alışveriş Banner Linki #2"
+                    },
+                    "shopping_banner_image_2": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "shopping_banner_image_2",
+                        "label": "Alışveriş Banner Resmi #2"
+                    },
+                    "shopping_banner_title_3": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Alışveriş Banner Başlığı #3"
+                    },
+                    "shopping_banner_link_3": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Alışveriş Banner Linki #3"
+                    },
+                    "shopping_banner_image_3": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "shopping_banner_image_3",
+                        "label": "Alışveriş Banner Resmi #3"
+                    },
+                    "shopping_banner_title_4": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Alışveriş Banner Başlığı #4"
+                    },
+                    "shopping_banner_link_4": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Alışveriş Banner Linki #4"
+                    },
+                    "shopping_banner_image_4": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "shopping_banner_image_4",
+                        "label": "Alışveriş Banner Resmi #4"
+                    },
+                    "footer_menu_type": {
+                        "type": "select",
+                        "default_value": "true",
+                        "options": [
+                            {
+                                "label": "Akordiyon",
+                                "value": "accordion"
+                            },
+                            {
+                                "label": "Liste",
+                                "value": "list"
+                            }
+                        ],
+                        "label": "Footer menülerinin mobil görünümü"
+                    }
+                }
+            },
+            {
+                "name": "Sosyal & İletişim",
+                "settings": {
+                    "footer_social_title": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Sosyal Medya Başlık"
+                    },
+                    "footer_social_sub_title": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Sosyal Medya Alt Başlık"
+                    },
+                    "phone": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Telefon Numarası"
+                    },
+                    "phone2": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Telefon Numarası 2"
+                    },
+                    "whatsapp_text": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Whatsapp Başlık"
+                    },
+                    "whatsapp": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Whatsapp Numarası"
+                    },
+                    "facebook": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Facebook Adresi"
+                    },
+                    "twitter": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Twitter Adresi"
+                    },
+                    "instagram": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Instagram Adresi"
+                    },
+                    "mail": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "E-Posta Adresi"
+                    }
+                }
+            },
+            {
+                "name": "Tema Slider",
+                "group": {
+                    "type": "tab",
+                    "values": [
+                        {
+                            "name": "#1",
+                            "settings": {
+                                "entry_slider_check_1": {
+                                    "type": "checkbox",
+                                    "default_value": "1",
+                                    "label": "Slider 1 Durumu"
+                                },
+                                "entry_slider_link_1": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 1 Linki"
+                                },
+                                "entry_slider_tag_title_1": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 1 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_1": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_1",
+                                    "label": "Slider 1 Resmi"
+                                },
+                                "entry_slider_mobile_image_1": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_1",
+                                    "label": "Slider 1 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#2",
+                            "settings": {
+                                "entry_slider_check_2": {
+                                    "type": "checkbox",
+                                    "default_value": "1",
+                                    "label": "Slider 2 Durumu"
+                                },
+                                "entry_slider_link_2": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 2 Linki"
+                                },
+                                "entry_slider_tag_title_2": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 2 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_2": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_2",
+                                    "label": "Slider 2 Resmi"
+                                },
+                                "entry_slider_mobile_image_2": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_2",
+                                    "label": "Slider 2 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#3",
+                            "settings": {
+                                "entry_slider_check_3": {
+                                    "type": "checkbox",
+                                    "default_value": "1",
+                                    "label": "Slider 3 Durumu"
+                                },
+                                "entry_slider_link_3": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 3 Linki"
+                                },
+                                "entry_slider_tag_title_3": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 3 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_3": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_3",
+                                    "label": "Slider 3 Resmi"
+                                },
+                                "entry_slider_mobile_image_3": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_3",
+                                    "label": "Slider 3 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#4",
+                            "settings": {
+                                "entry_slider_check_4": {
+                                    "type": "checkbox",
+                                    "default_value": "0",
+                                    "label": "Slider 4 Durumu"
+                                },
+                                "entry_slider_link_4": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 4 Linki"
+                                },
+                                "entry_slider_tag_title_4": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 4 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_4": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_4",
+                                    "label": "Slider 4 Resmi"
+                                },
+                                "entry_slider_mobile_image_4": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_4",
+                                    "label": "Slider 4 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#5",
+                            "settings": {
+                                "entry_slider_check_5": {
+                                    "type": "checkbox",
+                                    "default_value": "0",
+                                    "label": "Slider 5 Durumu"
+                                },
+                                "entry_slider_link_5": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 5 Linki"
+                                },
+                                "entry_slider_tag_title_5": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 5 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_5": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_5",
+                                    "label": "Slider 5 Resmi"
+                                },
+                                "entry_slider_mobile_image_5": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_5",
+                                    "label": "Slider 5 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#6",
+                            "settings": {
+                                "entry_slider_check_6": {
+                                    "type": "checkbox",
+                                    "default_value": "0",
+                                    "label": "Slider 6 Durumu"
+                                },
+                                "entry_slider_link_6": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 6 Linki"
+                                },
+                                "entry_slider_tag_title_6": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 6 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_6": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_6",
+                                    "label": "Slider 6 Resmi"
+                                },
+                                "entry_slider_mobile_image_6": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_6",
+                                    "label": "Slider 6 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#7",
+                            "settings": {
+                                "entry_slider_check_7": {
+                                    "type": "checkbox",
+                                    "default_value": "0",
+                                    "label": "Slider 7 Durumu"
+                                },
+                                "entry_slider_link_7": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 7 Linki"
+                                },
+                                "entry_slider_tag_title_7": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 7 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_7": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_7",
+                                    "label": "Slider 7 Resmi"
+                                },
+                                "entry_slider_mobile_image_7": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_7",
+                                    "label": "Slider 7 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#8",
+                            "settings": {
+                                "entry_slider_check_8": {
+                                    "type": "checkbox",
+                                    "default_value": "0",
+                                    "label": "Slider 8 Durumu"
+                                },
+                                "entry_slider_link_8": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 8 Linki"
+                                },
+                                "entry_slider_tag_title_8": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 8 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_8": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_8",
+                                    "label": "Slider 8 Resmi"
+                                },
+                                "entry_slider_mobile_image_8": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_8",
+                                    "label": "Slider 8 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#9",
+                            "settings": {
+                                "entry_slider_check_9": {
+                                    "type": "checkbox",
+                                    "default_value": "0",
+                                    "label": "Slider 9 Durumu"
+                                },
+                                "entry_slider_link_9": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 9 Linki"
+                                },
+                                "entry_slider_tag_title_9": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 9 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_9": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_9",
+                                    "label": "Slider 9 Resmi"
+                                },
+                                "entry_slider_mobile_image_9": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_9",
+                                    "label": "Slider 9 Mobil Resmi"
+                                }
+                            }
+                        },
+                        {
+                            "name": "#10",
+                            "settings": {
+                                "entry_slider_check_10": {
+                                    "type": "checkbox",
+                                    "default_value": "0",
+                                    "label": "Slider 10 Durumu"
+                                },
+                                "entry_slider_link_10": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 10 Linki"
+                                },
+                                "entry_slider_tag_title_10": {
+                                    "type": "text",
+                                    "default_value": "",
+                                    "label": "Slider 10 Resim Alt Etiketi"
+                                },
+                                "entry_slider_image_10": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_image_10",
+                                    "label": "Slider 10 Resmi"
+                                },
+                                "entry_slider_mobile_image_10": {
+                                    "type": "image",
+                                    "default_value": "",
+                                    "filename": "entry_slider_mobile_image_10",
+                                    "label": "Slider 10 Mobil Resmi"
+                                }
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "name": "Ürün Tab Başlıkları",
+                "settings": {
+                    "listtab_featured_title": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Sponsor Ürünler Başlığı"
+                    },
+                    "listtab_new_title": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Yeni Ürünler Başlığı"
+                    },
+                    "listtab_popular_title": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Popüler Ürünler Başlığı"
+                    },
+                    "listtab_discounted_title": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "İndirimli Ürünler Başlığı"
+                    }
+                }
+            },
+            {
+                "name": "Vitrin Başlıkları",
+                "settings": {
+                    "home_products_title": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Anasayfa Vitrin"
+                    }
+                }
+            },
+            {
+                "name": "Anasayfa Tema Bannerları",
+                "settings": {
+                    "theme_banner_check_10": {
+                        "type": "checkbox",
+                        "default_value": "1",
+                        "label": "Tema Banner 10 Durumu"
+                    },
+                    "theme_banner_link_10": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 10 Linki"
+                    },
+                    "theme_banner_tag_title_10": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 10 Resim Alt Etiketi"
+                    },
+                    "theme_banner_target_10": {
+                        "type": "checkbox",
+                        "default_value": "0",
+                        "label": "Yeni Sekmede Açılsın mı?"
+                    },
+                    "theme_banner_image_10": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "theme_banner_image_10",
+                        "label": "Tema Banner 10 Resmi"
+                    },
+                    "theme_banner_check_11": {
+                        "type": "checkbox",
+                        "default_value": "1",
+                        "label": "Tema Banner 11 Durumu"
+                    },
+                    "theme_banner_link_11": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 11 Linki"
+                    },
+                    "theme_banner_tag_title_11": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 11 Resim Alt Etiketi"
+                    },
+                    "theme_banner_target_11": {
+                        "type": "checkbox",
+                        "default_value": "0",
+                        "label": "Yeni Sekmede Açılsın mı?"
+                    },
+                    "theme_banner_image_11": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "theme_banner_image_11",
+                        "label": "Tema Banner 11 Resmi"
+                    },
+                    "theme_banner_check_12": {
+                        "type": "checkbox",
+                        "default_value": "1",
+                        "label": "Tema Banner 12 Durumu"
+                    },
+                    "theme_banner_link_12": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 12 Linki"
+                    },
+                    "theme_banner_tag_title_12": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 12 Resim Alt Etiketi"
+                    },
+                    "theme_banner_target_12": {
+                        "type": "checkbox",
+                        "default_value": "0",
+                        "label": "Yeni Sekmede Açılsın mı?"
+                    },
+                    "theme_banner_image_12": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "theme_banner_image_12",
+                        "label": "Tema Banner 12 Resmi"
+                    },
+                    "theme_banner_check_13": {
+                        "type": "checkbox",
+                        "default_value": "1",
+                        "label": "Tema Banner 13 Durumu"
+                    },
+                    "theme_banner_link_13": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 13 Linki"
+                    },
+                    "theme_banner_tag_title_13": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 13 Resim Alt Etiketi"
+                    },
+                    "theme_banner_target_13": {
+                        "type": "checkbox",
+                        "default_value": "0",
+                        "label": "Yeni Sekmede Açılsın mı?"
+                    },
+                    "theme_banner_image_13": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "theme_banner_image_13",
+                        "label": "Tema Banner 13 Resmi"
+                    },
+                    "theme_banner_check_14": {
+                        "type": "checkbox",
+                        "default_value": "1",
+                        "label": "Tema Banner 14 Durumu"
+                    },
+                    "theme_banner_link_14": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 14 Linki"
+                    },
+                    "theme_banner_tag_title_14": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 14 Resim Alt Etiketi"
+                    },
+                    "theme_banner_target_14": {
+                        "type": "checkbox",
+                        "default_value": "0",
+                        "label": "Yeni Sekmede Açılsın mı?"
+                    },
+                    "theme_banner_image_14": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "theme_banner_image_14",
+                        "label": "Tema Banner 14 Resmi"
+                    },
+                    "theme_banner_check_15": {
+                        "type": "checkbox",
+                        "default_value": "1",
+                        "label": "Tema Banner 15 Durumu"
+                    },
+                    "theme_banner_link_15": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 15 Linki"
+                    },
+                    "theme_banner_tag_title_15": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 15 Resim Alt Etiketi"
+                    },
+                    "theme_banner_target_15": {
+                        "type": "checkbox",
+                        "default_value": "0",
+                        "label": "Yeni Sekmede Açılsın mı?"
+                    },
+                    "theme_banner_image_15": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "theme_banner_image_15",
+                        "label": "Tema Banner 15 Resmi"
+                    },
+                    "theme_banner_check_16": {
+                        "type": "checkbox",
+                        "default_value": "1",
+                        "label": "Tema Banner 16 Durumu"
+                    },
+                    "theme_banner_link_16": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 16 Linki"
+                    },
+                    "theme_banner_tag_title_16": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Tema Banner 16 Resim Alt Etiketi"
+                    },
+                    "theme_banner_target_16": {
+                        "type": "checkbox",
+                        "default_value": "0",
+                        "label": "Yeni Sekmede Açılsın mı?"
+                    },
+                    "theme_banner_image_16": {
+                        "type": "image",
+                        "default_value": "",
+                        "filename": "theme_banner_image_16",
+                        "label": "Tema Banner 16 Resmi"
+                    }
+                }
+            },
+            {
+                "name": "E-BÜLTEN",
+                "settings": {
+                    "newsletter_title": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "E-Bülten Başlığı"
+                    },
+                    "newsletter_short_details": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "E-Bülten Kısa Açıklaması"
+                    },
+                    "newsletter_placeholder": {
+                        "type": "text",
+                        "default_value": "E-mail adresinizi yazınız.",
+                        "label": "E-Bülten Metni"
+                    }
+                }
+            },
+            {
+                "name": "Blog",
+                "settings": {
+                    "blog_check": {
+                        "type": "checkbox",
+                        "default_value": "1",
+                        "label": "Blog Durumu"
+                    },
+                    "blog_header": {
+                        "type": "text",
+                        "default_value": "",
+                        "label": "Blog Başlığı"
+                    },
+                    "blog_read_more": {
+                        "type": "text",
+                        "default_value": "Devamını Oku",
+                        "label": "Blog Devamını Oku Butonu"
+                    }
+                }
+            }
+        ]
+    }
+}

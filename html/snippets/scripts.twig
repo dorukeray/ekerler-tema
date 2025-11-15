@@ -1,0 +1,10 @@
+<script type="text/javascript" src="{{ themeAsset('javascript/theme.js') }}"></script>
+<script type="text/javascript" src="{{ themeAsset('javascript/navigation-menu.js') }}"></script>
+<script type="text/javascript" src="{{ themeAsset('javascript/rateyo.js') }}"></script>
+<script type="text/javascript">
+    var brands = JSON.parse('{{ getBrandsJson() }}');
+    var categories = JSON.parse('{{ getCategoriesJson() }}');
+</script>
+{% if theme.settings.use_lazy_load %}
+	<script type="text/javascript" src="{{ themeAsset('javascript/lazyload.min.js') }}"></script>
+{% endif %}

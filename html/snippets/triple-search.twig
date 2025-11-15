@@ -1,0 +1,41 @@
+{% if preferences.use_triple_search_box %}
+<div class="triple-search-container">
+    <div class="triple-search-title">
+        <span>HIZLI MAMA BUL</span>
+    </div>
+    <div id="triple-search-box">
+        <form action="{{ path('product_list_search') }}" method="POST">
+            <input type="text" class="form-control" id="label" name="label" value="" hidden>
+            <div class="search-colon-inner">
+                <div class="search-colon">
+                    <select name='firstLevelCategoryId' class="form-control">
+                        <option value="0">Kategori Seçiniz</option>
+                        {% for first_level_category in first_level_categories %}
+                        <option value="{{ first_level_category.id }}" {% if search_params.firstLevelCategoryId == first_level_category.id %} selected {% endif %}>{{ first_level_category.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="search-colon">
+                    <select name="secondLevelCategoryId" class="form-control">
+                        <option value="0">Kategori Seçiniz</option>
+                        {% for second_level_category in second_level_categories %}
+                        <option value="{{ second_level_category.id }}" {% if search_params.secondLevelCategoryId == second_level_category.id %} selected {% endif %}>{{ second_level_category.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="search-colon">
+                    <select name="thirdLevelCategoryId" class="form-control">
+                        <option value="0">Kategori Seçiniz</option>
+                        {% for third_level_category in third_level_categories %}
+                        <option value="{{ third_level_category.id }}" {% if search_params.thirdLevelCategoryId == third_level_category.id %} selected {% endif %}>{{ third_level_category.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="triple-btn">
+                    <input type="submit" value="" class="btn btn-primary btn-block">
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+{% endif %}

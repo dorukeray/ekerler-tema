@@ -1,0 +1,107 @@
+<header id="header">
+    {% if theme.settings.header_cargo_text %}
+    <div class="header-top">
+        <div class="container">
+            <div class="row">
+                <p class="header-cargo-text">
+                    {{ theme.settings.header_cargo_text }}
+                </p>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+    <div class="header-middle">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-12">
+                    <div class="logo">
+                        <a href="{{ path('entry') }}" aria-label="Logo">
+                            <img src="{{ themeAsset(theme.settings.logo) }}" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-9 col-12 header-middle-wrap">
+                    <div class="row">
+                        <div class="col-12 header-middle-top">
+                            {% if theme.settings.phone %}
+                            <div class="header-phone">
+                                <a href="tel:{{ theme.settings.phone | replace({' ': ''}) }}">
+                                    <i>
+                                        <img src="{{ themeAsset('images/icon-phone.svg') }}" />
+                                    </i>
+                                    <span class="phone-1-header">{{ theme.settings.phone }}</span>
+                                    <span> {{ theme.settings.phone2 }}</span>
+                                </a>
+                            </div>
+                            {% endif %}
+                            {% if site.menu_items.row1 | length > 0 %}
+                            <ul class="menu-items-row1">
+                                {% for menu_item in site.menu_items.row1 %}
+                                <li>
+                                    <a href="{{ menu_item.link }}" target="{{ menu_item.target }}" rel="noopener">{{ menu_item.label }}</a>
+                                </li>
+                                {% endfor %}
+                            </ul>
+                            {% endif %}
+                        </div>
+                        <div class="col-lg-7 col-12">
+                            <div class="search">
+                                <form action="{{ path('search') }}" data-selector="search-form">
+                                    <input type="text" name="q" placeholder="{{ theme.settings.search_placeholder }}" onfocus="this.placeholder = ''" onblur="this.placeholder = '{{ theme.settings.search_placeholder }}'" aria-label="Search" {% if theme.settings.use_search_auto_complete %}class="auto-complete"{% endif %}>
+                                    <button></button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-12 header-middle-right">
+                            <div class="user-menu">
+                                {% if not visitor.isMember %}
+                                <div class="user-menu-icon">
+                                    <a href="{{ path('member_login') }}" aria-label="Member Login">
+                                        <img src="{{ themeAsset('images/icon-user.svg') }}" />
+                                    </a>
+                                </div>
+                                <div class="user-menu-text d-none d-lg-block">
+                                    <a href="{{ path('member_login') }}" aria-label="Member Login">{{ theme.settings.user_login }}</a>
+                                    <a href="{{ path('member_signup') }}" aria-label="Member Signup">{{ theme.settings.user_signup }}</a>
+                                </div>
+                                {% else %}
+                                <div class="user-menu-icon">
+                                    <a href="{{ path('member_index') }}" aria-label="Member Profile">
+                                        <img src="{{ themeAsset('images/icon-user.svg') }}" />
+                                        <i class="fas fa-check"></i>
+                                    </a>
+                                </div>
+                                <div class="user-menu-text d-none d-lg-block">
+                                    <a href="{{ path('member_index') }}" aria-label="Member Profile">{{ theme.settings.user_myaccount }}</a>
+                                    <a href="{{ path('member_logout') }}" aria-label="Member Signup">{{ theme.settings.user_logout }}</a>
+                                </div>
+
+                                {% endif %}
+                            </div>
+                            <div class="cart-menu">
+                                <a href="{{ path('cart_index') }}" aria-label="Cart" data-mode="custom" data-overlay="inside">
+                                    <i></i>
+                                    <div class="cart-inner">
+                                        <span>{{ theme.settings.cart_title }}</span>
+                                        <div class="cart-price" data-selector="cart-total-price"></div>
+                                    </div>
+                                    <div class="cart-amount" data-selector="cart-item-count"></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  
+    <div class="header-bottom">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    {{ macro_global('navigationMenu') }}
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
